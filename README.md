@@ -10,7 +10,9 @@ Serverless, peer-to-peer file transfer in the browser. Two devices pair by scann
 - Multiple files, drag and drop, paste, text/link sending, local-only history (IndexedDB)
 - Installable PWA, responsive layout, light/dark theme, keyboard accessible
 
-> **Status.** Unit tests (17) pass and the production build and lint are clean. Laptop to laptop in Chrome has been checked by hand (file arrives, hash verified). Phone to laptop is not yet recorded: see [Tested on](#tested-on) and fill it in after you try it.
+> **Live demo:** https://samsammal2006.github.io/droplink/
+>
+> **Status.** 18 unit tests pass, and lint and the production build are clean. On the deployed HTTPS site, a file was sent with SHA-256 verification between two browser windows, and between two devices on the same Wi-Fi paired by QR code. iPhone Safari has not been tested; see [Tested on](#tested-on).
 
 ## Quick start
 
@@ -95,9 +97,9 @@ DESIGN.md · BENCHMARKS.md · DEPLOY.md
 
 | Pair | Result |
 |---|---|
-| Laptop ↔ laptop, Chrome (same machine, two windows) | File sent, hash verified |
-| Android Chrome ↔ laptop (deployed HTTPS) | ⟦ fill in after testing ⟧ |
-| iPhone Safari ↔ laptop | ⟦ fill in after testing ⟧ |
+| Laptop ↔ laptop, Chrome (deployed HTTPS site, two windows) | File sent, hash verified |
+| Laptop ↔ second device on the same Wi-Fi, paired by QR code | File sent and received |
+| iPhone Safari ↔ laptop | Not tested |
 
 ## Testing
 

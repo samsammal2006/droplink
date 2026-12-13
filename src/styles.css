@@ -46,3 +46,4 @@ progress::-webkit-progress-bar{background:var(--line);border-radius:99px}progres
 .note{color:var(--mut);font-size:.9rem}footer{text-align:center;color:var(--mut);font-size:.9rem;padding:24px 0 40px}
 @media(max-width:560px){nav{gap:.9rem;font-size:.9rem}.inline{flex-direction:column}.inline button{width:100%}.steps li{font-size:.75rem}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+.btn{min-height:46px;padding:0 1.25rem;border-radius:12px;font-weight:700;margin:0 .5rem .5rem 0;justify-content:center}
