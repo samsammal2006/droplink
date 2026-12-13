@@ -61,7 +61,7 @@ export function App() {
       if (role === 'send') await peer.acceptAnswer(c);
       else { setRole('receive'); setCode(await peer.acceptOffer(c)); }
     });
-    // eslint-disable-next-line react-hooks/exhaustive-deps
+    
   }, [peer, role]);
 
   useEffect(() => {
